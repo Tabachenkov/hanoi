@@ -1,0 +1,6 @@
+PROJECT_NAME = hanoi
+INPUT = "@srcdir@/README.md" "@srcdir@/hanoi.h"
+USE_MDFILE_AS_MAINPAGE = "@srcdir@/README.md"
+GENERATE_LATEX = NO
+HAVE_DOT = NO
+QUIET = YES

@@ -1,0 +1,41 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#, c-format
+msgid "Disk %d: %c -> %c\n"
+msgstr "Диск %d: %c -> %c\n"
+
+msgid ""
+"Usage: hanoi [-a] [-t SEC] PEGS TARGET\n"
+"Moves all disks from pegs to target rod\n"
+"Enter rod numbers (1,2,3) per each disk from the smallest to the biggest (number of disks is "
+"from 1 to 20) within PEGS string\n\n"
+"  -a        animates rods and disks and their moves\n"
+"  -t SEC    moves' delay duration (in seconds, default: 0.25)\n"
+"  --help    reports this help\n"
+"  --version shows the version\n\n"
+"Example: hanoi -a 213 3"
+msgstr ""
+"Запуск: hanoi [-a] [-t СЕК] СТЕРЖНИ ЦЕЛЬ\n"
+"Переместить все диски со стержней на целевой.\n"
+"Введите номера стержней для каждого диска от малого до самого большого (число дисков "
+"от 1 до 20) в строке СТЕРЖНИ.\n\n"
+"  -a        производит анимацию стержней, дисков и их перемещений\n"
+"  -t СЕК    задать задержку между перемещениями в секундах (по умолчанию 0.25)\n"
+"  --help    показать данную справку\n"
+"  --version показать версию\n\n"
+"Пример: hanoi -a 213 3"
+
+msgid "You must provide SEC value which belongs to float range"
+msgstr "Значение задержки выходит за диапазон типа float."
+
+msgid "You must provide nonnegative float value of SEC"
+msgstr "Укажите неотрицательную задержку в секундах."
+
+msgid "Wrong options. See --help."
+msgstr "Неверные параметры. См. --help."
+
+msgid "Expected from 1 to 20 pegs numbers (1,2,3) and target rod number (also 1,2 or 3). See --help."
+msgstr "Укажите от 1 до 20 номеров начальных стержней (1,2,3) и номер целевого стержня (также 1,2 или 3). См. --help."
